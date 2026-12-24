@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="184" viewBox="0 0 820 184" font-family="Segoe UI,Arial,sans-serif"><rect width="820" height="184" rx="13" fill="#191b2e"/><style>@keyframes pulse{50%{opacity:.28}}@media(prefers-reduced-motion:no-preference){.cursor{animation:pulse 2s ease-in-out infinite}}</style>
+<g font-family="Consolas,monospace"><text x="30" y="45" fill="#a0b9d0" font-size="17">~/portfolio $ whoami</text>
+<text x="28" y="102" fill="#f0f6fc" font-size="35" font-weight="700">Mukhammed Abu Suveilim</text>
+<text x="30" y="145" font-size="19" fill="#bba7ff">Data Scientist / ML Engineer</text><rect class="cursor" x="365" y="128" width="11" height="20" fill="#9774ed"/></g><g fill="none" stroke="#bba7ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></g></svg>
